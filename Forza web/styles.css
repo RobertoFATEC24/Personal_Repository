@@ -1,0 +1,107 @@
+/* Estilos Gerais */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #1a1a1a;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #ff4c00;
+    padding: 100px;
+    text-align: center;
+    background-image: url('https://news.xbox.com/en-us/wp-content/uploads/sites/2/2021/11/ForzaHorizon5_Launch_Review-01_16x9_WM.jpg');
+    background-size: cover;
+    background-position: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+    color: #ffffff;
+}
+
+/* Navegação */
+nav {
+    position: fixed;
+    top: 186px;
+    left: 0;
+    width: 100%;
+    background-color: #333333c4;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 1.2em;
+}
+
+nav ul li a:hover {
+    color: #ff4c00;
+}
+
+/* Seções */
+section {
+    padding: 20px;
+    margin: 20px;
+    background-color: #2a2a2a;
+    border-radius: 10px;
+}
+
+section h2 {
+    color: #ff4c00;
+}
+
+/* Conteúdo Principal */
+main {
+    margin-top: 300px;
+    padding: 20px;
+}
+
+/* Rodapé */
+footer {
+    background-color: #333333;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+footer p {
+    margin: 0;
+    color: #ffffff;
+}
+
+/* Estilos para os Posts */
+.post {
+    background-color: #333333;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.post img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
