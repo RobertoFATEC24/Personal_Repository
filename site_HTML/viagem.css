@@ -1,0 +1,51 @@
+header {
+    background: #834091;
+    color: #ffffff;
+    padding: 0.10%;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    width: 100%;
+    margin-top: -1%;
+}
+
+header nav ul {
+    list-style: none;
+}
+
+header nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+header nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+}
+section {
+    padding: 2rem;
+    margin: 1rem 0;
+    background: #ffffff;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#home {
+    background: url('https://wallpapercave.com/wp/wp6771301.jpg') no-repeat center center/cover;
+    background-size: cover;
+    color: #ffffff;
+    text-align: center;
+    padding: 5rem 0;
+}
+
+#home h1 {
+    font-size: 3rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#tickets {
+    background: #65059c;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    color: #650965;
+}
