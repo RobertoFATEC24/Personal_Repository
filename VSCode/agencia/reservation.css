@@ -1,0 +1,72 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos gerais */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #973ea8;
+    color: #65059c;
+}
+
+/* Seções */
+section {
+    padding: 2rem;
+    margin: 1rem 0;
+    background: #ffffff;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+#home {
+    background: url('https://wallpapercave.com/wp/wp6771301.jpg') no-repeat center center/cover;
+    background-size: cover;
+    color: #ffffff;
+    text-align: center;
+    padding: 5rem 0;
+}
+#home h1 {
+    font-size: 3rem;
+}
+nav ul {
+    display: flex;
+    justify-content: center;
+    background: #474747;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+    list-style: none;
+}
+nav ul li {
+    margin-right: 1rem;
+}
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+.button-container {
+    display: flex;
+    justify-content: right;
+    list-style: none;
+    padding: 0;
+    gap: 5px;
+}
+.button-container button {
+    padding: 30px 40px;
+    border: none;
+    border-radius: 20px;
+    background-color: #9200d6;
+    color: #ffffff;
+    font-size: medium;
+    cursor: pointer;
+    transition: background-color 0.03 ease;
+    position: center;
+    
+
+}
+.button-container button:hover {
+    background-color: #55016e;
+}
